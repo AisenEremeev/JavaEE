@@ -1,0 +1,13 @@
+server:
+  port: 8082
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/students_db
+    username: postgres
+    password: 15973
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
